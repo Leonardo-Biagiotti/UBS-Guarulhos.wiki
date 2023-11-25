@@ -127,7 +127,12 @@ Opção [17] – Possibilita alterar o número de salas especializadas de atendi
 uma UBS. No exemplo, o número de salas de clínica básica da UBS Paraventi foi 
 alterado pra 50.
 
+![image](https://github.com/Leonardo-Biagiotti/UBS-Guarulhos/assets/83624858/30d5254e-a97a-4d3c-9f4c-b86b8dff0066)
+
 Antes da alteração.
 
+![image](https://github.com/Leonardo-Biagiotti/UBS-Guarulhos/assets/83624858/ced13743-f1d7-480e-ac1e-e4a3ecd77044)
 
 Depois da alteração.
+
+![image](https://github.com/Leonardo-Biagiotti/UBS-Guarulhos/assets/83624858/2494c5bd-81d9-47d6-ad75-e816f45afd83)
