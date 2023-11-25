@@ -18,6 +18,7 @@ determinar o conteúdo do vértice inserido.
 
 
 Conteúdo armazenado na memória depois da inserção.
+
 Opção [4] – Permite remover UBSs (vértices) do grafo.
 Conteúdo armazenado na memória depois da remoção.
 
