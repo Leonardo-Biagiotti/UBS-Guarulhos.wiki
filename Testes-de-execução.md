@@ -1,9 +1,3 @@
-<h1 align="center"> Menu </h1>
-
-
-
-<h1 align="center"> Leitura de arquivos </h1>
-
 Opção [1] – Realiza a leitura dos dados a partir do arquivo grafo.txt e os armazena na 
 memória. Não retorna nada.
 
