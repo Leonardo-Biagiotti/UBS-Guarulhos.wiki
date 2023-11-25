@@ -104,19 +104,24 @@ Opção [12] – Informa o grau dos vértices do grafo que está armazenado na m
 Opção [13] – Lista todas as UBSs (vértices). (Imagem cortada para facilitar a 
 visualização).
 
+![image](https://github.com/Leonardo-Biagiotti/UBS-Guarulhos/assets/83624858/0d90d073-3e92-457b-a312-3ddc3da8eb82)
 
 Opção [14] – Exibe todas as salas de atendimento da UBS informada.
 
+![image](https://github.com/Leonardo-Biagiotti/UBS-Guarulhos/assets/83624858/e17ac3f2-822e-47e2-89c5-3f68e659164c)
 
 Opção [15] – Traça a menor rota entre uma UBS origem e uma UBS destino, mostrando 
 a distância total entre elas (em quilometro) e a rota que deve ser feita passando por 
 outras UBSs.
 
-
+![image](https://github.com/Leonardo-Biagiotti/UBS-Guarulhos/assets/83624858/27ea5200-83c5-4087-bbfc-c664e3ff6dc6)
 
 Opção [16] – Possibilita buscar UBSs com um número específico de salas 
 especializadas de atendimento. No exemplo, foram buscadas UBSs que tenham 3 salas 
 de atendimento odontológico, resultando em 3 opções.
+
+![image](https://github.com/Leonardo-Biagiotti/UBS-Guarulhos/assets/83624858/1b6ff546-2c39-4419-aaba-24942390b37e)
+
 
 Opção [17] – Possibilita alterar o número de salas especializadas de atendimento de 
 uma UBS. No exemplo, o número de salas de clínica básica da UBS Paraventi foi 
