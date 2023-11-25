@@ -44,7 +44,7 @@ visualização).
 
 Opção [10] – Informa se o grafo que está armazenado na memória é conexo ou 
 desconexo. 
- UNIVERSIDADE PRESBITERIANA MACKENZIE
+
 
 
 Opção [0] – Finaliza a execução do programa.
