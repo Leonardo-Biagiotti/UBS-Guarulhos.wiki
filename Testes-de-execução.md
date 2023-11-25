@@ -1,3 +1,85 @@
 <h1 align="center"> Menu </h1>
 
-![menu](https://github.com/Leonardo-Biagiotti/UBS-Guarulhos/assets/83624858/58f18b11-9202-43c6-a511-e9744658cda4)
+
+Opção [1] – Realiza a leitura dos dados a partir do arquivo grafo.txt e os armazena na 
+memória. Não retorna nada.
+
+Opção [2] – Grava os dados armazenados na memória no arquivo grafo.txt.
+
+
+
+Conteúdo armazenado na memória
+
+Conteúdo do arquivo grafo.txt.
+Conteúdo do arquivo grafo.txt depois da seleção da opção [2]
+Opção [3] – Permite inserir novas UBSs (vértices) no grafo, é possível também 
+determinar o conteúdo do vértice inserido.
+
+
+Conteúdo armazenado na memória depois da inserção.
+Opção [4] – Permite remover UBSs (vértices) do grafo.
+Conteúdo armazenado na memória depois da remoção.
+
+
+Opção [5] – Permite inserir novas rotas entre as UBSs (arrestas) no grafo, é possível 
+também determinar o peso da arresta. (Imagem cortada para facilitar a visualização)
+Conteúdo armazenado na memória depois da inserção.
+
+
+Opção [6] – Permite remover rotas (arrestas) do grafo. (Imagem cortada para facilitar a 
+visualização)
+Conteúdo armazenado na memória depois da remoção.
+
+
+Opção [7] – Imprime o conteúdo do arquivo grafo.txt na tela. (Imagem cortada em dois 
+pontos para facilitar a visualização)
+
+
+Opção [8] – Imprime os dados que estão armazenados na memória na tela. (Imagem 
+cortada em dois pontos para facilitar a visualização)
+ 
+
+Opção [9] – Imprime a matriz de adjacência na tela. (Imagem cortada para facilitar a 
+visualização).
+
+Opção [10] – Informa se o grafo que está armazenado na memória é conexo ou 
+desconexo. 
+ UNIVERSIDADE PRESBITERIANA MACKENZIE
+
+
+Opção [0] – Finaliza a execução do programa.
+
+4. Testes de execução – Parte 2
+Opção [11] – Informa se o grafo que está armazenado na memória possui caminho 
+euleriano.
+
+
+Opção [12] – Informa o grau dos vértices do grafo que está armazenado na memória.
+(Imagem cortada para facilitar a visualização).
+
+
+Opção [13] – Lista todas as UBSs (vértices). (Imagem cortada para facilitar a 
+visualização).
+
+
+Opção [14] – Exibe todas as salas de atendimento da UBS informada.
+
+
+Opção [15] – Traça a menor rota entre uma UBS origem e uma UBS destino, mostrando 
+a distância total entre elas (em quilometro) e a rota que deve ser feita passando por 
+outras UBSs.
+
+
+
+Opção [16] – Possibilita buscar UBSs com um número específico de salas 
+especializadas de atendimento. No exemplo, foram buscadas UBSs que tenham 3 salas 
+de atendimento odontológico, resultando em 3 opções.
+
+Opção [17] – Possibilita alterar o número de salas especializadas de atendimento de 
+uma UBS. No exemplo, o número de salas de clínica básica da UBS Paraventi foi 
+alterado pra 50.
+
+Antes da alteração.
+
+
+Depois da alteração.
