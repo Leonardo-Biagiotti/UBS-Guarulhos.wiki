@@ -93,7 +93,7 @@ Opção [0] – Finaliza a execução do programa.
 Opção [11] – Informa se o grafo que está armazenado na memória possui caminho 
 euleriano.
 
-![image](https://github.com/Leonardo-Biagiotti/UBS-Guarulhos/assets/83624858/79c01276-e87c-418c-8af7-10c9c72ef100)
+![image](https://github.com/Leonardo-Biagiotti/UBS-Guarulhos/assets/83624858/52d01a99-6411-4914-8132-c0488c1699cf)
 
 
 Opção [12] – Informa o grau dos vértices do grafo que está armazenado na memória.
