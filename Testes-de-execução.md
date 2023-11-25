@@ -12,6 +12,7 @@ Conteúdo armazenado na memória
 
 Conteúdo do arquivo grafo.txt.
 Conteúdo do arquivo grafo.txt depois da seleção da opção [2]
+
 Opção [3] – Permite inserir novas UBSs (vértices) no grafo, é possível também 
 determinar o conteúdo do vértice inserido.
 
