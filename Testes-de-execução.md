@@ -12,10 +12,16 @@ memória. Não retorna nada.
 Opção [2] – Grava os dados armazenados na memória no arquivo grafo.txt.
 
 
+![image](https://github.com/Leonardo-Biagiotti/UBS-Guarulhos/assets/83624858/b7d2deb2-2a0c-45b1-8292-1781b37892b6)
 
 Conteúdo armazenado na memória
 
+![image](https://github.com/Leonardo-Biagiotti/UBS-Guarulhos/assets/83624858/8e5e1104-07ce-4c7b-85ed-63ad7aa4e01d)
+
 Conteúdo do arquivo grafo.txt.
+
+![image](https://github.com/Leonardo-Biagiotti/UBS-Guarulhos/assets/83624858/2bd6b5ab-8dbf-4b08-8e48-e762a948c5b0)
+
 Conteúdo do arquivo grafo.txt depois da seleção da opção [2]
 
 Opção [3] – Permite inserir novas UBSs (vértices) no grafo, é possível também 
