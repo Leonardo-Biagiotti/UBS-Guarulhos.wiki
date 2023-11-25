@@ -2,7 +2,7 @@
 
 ![mapa ubs guarrulhos](https://github.com/Leonardo-Biagiotti/UBS-Guarulhos/assets/83624858/59a4cdc0-d781-44f1-a374-047fb0291f6a)
 
-<h1 align="center"> Lista de UBS por distritos </h1>
+<h1 align="center"> Lista de UBS por distritos e região </h1>
 
 ![listas UBS](https://github.com/Leonardo-Biagiotti/UBS-Guarulhos/assets/83624858/f2aeeb07-1178-419b-8aa2-aca36c403f17)
 
