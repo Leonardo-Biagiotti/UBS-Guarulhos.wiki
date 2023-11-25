@@ -1,6 +1,6 @@
 <h1 align="center"> Menu </h1>
 
-![1](https://github.com/Leonardo-Biagiotti/UBS-Guarulhos/assets/83624858/645c93e3-56a6-4875-9801-6470c09c407a)
+
 
 <h1 align="center"> Leitura de arquivos </h1>
 
@@ -20,6 +20,8 @@ Conteúdo do arquivo grafo.txt depois da seleção da opção [2]
 
 Opção [3] – Permite inserir novas UBSs (vértices) no grafo, é possível também 
 determinar o conteúdo do vértice inserido.
+
+![image](https://github.com/Leonardo-Biagiotti/UBS-Guarulhos/assets/83624858/f5c51e2f-d4c1-439d-bf18-f1de2217b8ce)
 
 
 Conteúdo armazenado na memória depois da inserção.
