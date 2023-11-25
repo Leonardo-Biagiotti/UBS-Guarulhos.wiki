@@ -34,9 +34,12 @@ determinar o conteúdo do vértice inserido.
 Conteúdo armazenado na memória depois da inserção.
 
 Opção [4] – Permite remover UBSs (vértices) do grafo.
-Conteúdo armazenado na memória depois da remoção.
 
 ![image](https://github.com/Leonardo-Biagiotti/UBS-Guarulhos/assets/83624858/2cec71b1-87dd-4d4f-bfc8-ad7411956e40)
+
+Conteúdo armazenado na memória depois da remoção.
+
+![image](https://github.com/Leonardo-Biagiotti/UBS-Guarulhos/assets/83624858/21e9e395-c96c-43e7-99e5-e42c8dc30f39)
 
 Opção [5] – Permite inserir novas rotas entre as UBSs (arrestas) no grafo, é possível 
 também determinar o peso da arresta. (Imagem cortada para facilitar a visualização)
