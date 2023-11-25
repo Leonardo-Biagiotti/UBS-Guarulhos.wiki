@@ -4,10 +4,12 @@
 
 <h1 align="center"> Leitura de arquivos </h1>
 
-![image](https://github.com/Leonardo-Biagiotti/UBS-Guarulhos/assets/83624858/2f7d4f45-f179-4875-8f02-7679e743921b)
-
 Opção [1] – Realiza a leitura dos dados a partir do arquivo grafo.txt e os armazena na 
 memória. Não retorna nada.
+
+![image](https://github.com/Leonardo-Biagiotti/UBS-Guarulhos/assets/83624858/2f7d4f45-f179-4875-8f02-7679e743921b)
+
+
 
 Opção [2] – Grava os dados armazenados na memória no arquivo grafo.txt.
 
