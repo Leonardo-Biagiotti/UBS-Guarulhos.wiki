@@ -45,7 +45,11 @@ Conteúdo armazenado na memória depois da remoção.
 
 Opção [5] – Permite inserir novas rotas entre as UBSs (arrestas) no grafo, é possível 
 também determinar o peso da arresta. (Imagem cortada para facilitar a visualização)
+
+![image](https://github.com/Leonardo-Biagiotti/UBS-Guarulhos/assets/83624858/5133e9c9-fb8a-405f-b0da-c8ee9a088557)
+
 Conteúdo armazenado na memória depois da inserção.
+![image](https://github.com/Leonardo-Biagiotti/UBS-Guarulhos/assets/83624858/7c95b9a2-c02e-4ee4-b9f6-2751d2f4c051)
 
 
 Opção [6] – Permite remover rotas (arrestas) do grafo. (Imagem cortada para facilitar a 
