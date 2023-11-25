@@ -44,7 +44,7 @@
 <ul>
   <li> <a href="https://github.com/Leonardo-Biagiotti/UBS-Guarulhos/wiki/Defini%C3%A7%C3%A3o-do-projeto">Definição do projeto</a>
   <li> <a href="https://github.com/Leonardo-Biagiotti/UBS-Guarulhos/wiki/Objetivos-do-Desenvolvimento-Sustent%C3%A1vel">Objetivos do Desenvolvimento Sustentável</a>
-  <li> <a href="https://github.com/duduveit/Animely/wiki/Demonstra%C3%A7%C3%A3o-do-jogo-Parte-1-%5BTG2%5D">Testes de execução</a>
+  <li> <a href="https://github.com/Leonardo-Biagiotti/UBS-Guarulhos/wiki/Testes-de-execu%C3%A7%C3%A3o">Testes de execução</a>
 </ul>
 
 </body>
