@@ -42,7 +42,7 @@
 
 <h2 align="center">Sumário</h2>
 <ul>
-  <li> <a href="https://github.com/duduveit/Animely/wiki/Defini%C3%A7%C3%A3o-de-demanda-de-desenvolvimento">Definição de demanda de desenvolvimento</a>
+  <li> <a href="https://github.com/Leonardo-Biagiotti/UBS-Guarulhos/wiki/Defini%C3%A7%C3%A3o-do-projeto">Definição do projeto</a>
   <li> <a href="https://github.com/duduveit/Animely/wiki/Levantamento-de-requisitos">Levantamento de requisitos</a>
   <li> <a href="https://github.com/duduveit/Animely/wiki/Diagramas-UML">Diagramas UML</a>
   <li> <a href="https://github.com/duduveit/Animely/wiki/Arquitetura-do-sistema">Arquitetura do sistema</a>
