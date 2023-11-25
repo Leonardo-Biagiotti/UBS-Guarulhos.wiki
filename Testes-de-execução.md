@@ -1,5 +1,10 @@
 <h1 align="center"> Menu </h1>
 
+![1](https://github.com/Leonardo-Biagiotti/UBS-Guarulhos/assets/83624858/645c93e3-56a6-4875-9801-6470c09c407a)
+
+<h1 align="center"> Leitura de arquivos </h1>
+
+![image](https://github.com/Leonardo-Biagiotti/UBS-Guarulhos/assets/83624858/2f7d4f45-f179-4875-8f02-7679e743921b)
 
 Opção [1] – Realiza a leitura dos dados a partir do arquivo grafo.txt e os armazena na 
 memória. Não retorna nada.
