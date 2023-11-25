@@ -99,7 +99,7 @@ euleriano.
 Opção [12] – Informa o grau dos vértices do grafo que está armazenado na memória.
 (Imagem cortada para facilitar a visualização).
 
-![image](https://github.com/Leonardo-Biagiotti/UBS-Guarulhos/assets/83624858/98b4a279-c4dc-41b5-92c6-d3d0ecfe413c)
+![image](https://github.com/Leonardo-Biagiotti/UBS-Guarulhos/assets/83624858/1c3848ab-ffee-4730-b421-16ecb6b6cc9c)
 
 Opção [13] – Lista todas as UBSs (vértices). (Imagem cortada para facilitar a 
 visualização).
