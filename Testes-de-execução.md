@@ -58,23 +58,32 @@ Conteúdo armazenado na memória depois da inserção.
 
 Opção [6] – Permite remover rotas (arrestas) do grafo. (Imagem cortada para facilitar a 
 visualização)
+
+![image](https://github.com/Leonardo-Biagiotti/UBS-Guarulhos/assets/83624858/f5173a1a-50ab-4e69-928a-a2443e040e24)
+
 Conteúdo armazenado na memória depois da remoção.
 
+![image](https://github.com/Leonardo-Biagiotti/UBS-Guarulhos/assets/83624858/18bc4114-4a66-4c4c-99e4-92d5cb886338)
 
 Opção [7] – Imprime o conteúdo do arquivo grafo.txt na tela. (Imagem cortada em dois 
 pontos para facilitar a visualização)
 
+![image](https://github.com/Leonardo-Biagiotti/UBS-Guarulhos/assets/83624858/7c8b3657-66c5-4610-acab-f6f0960cf714)
 
 Opção [8] – Imprime os dados que estão armazenados na memória na tela. (Imagem 
 cortada em dois pontos para facilitar a visualização)
  
+![image](https://github.com/Leonardo-Biagiotti/UBS-Guarulhos/assets/83624858/29c22ed5-df1b-409f-b27e-2c2951bcc33d)
 
 Opção [9] – Imprime a matriz de adjacência na tela. (Imagem cortada para facilitar a 
 visualização).
 
+![image](https://github.com/Leonardo-Biagiotti/UBS-Guarulhos/assets/83624858/a6ee81a5-b89f-4840-be09-7254372e29be)
+
 Opção [10] – Informa se o grafo que está armazenado na memória é conexo ou 
 desconexo. 
 
+![image](https://github.com/Leonardo-Biagiotti/UBS-Guarulhos/assets/83624858/4bfc60e4-7d6f-4477-962d-24f964b51b63)
 
 
 Opção [0] – Finaliza a execução do programa.
@@ -83,10 +92,13 @@ Opção [0] – Finaliza a execução do programa.
 Opção [11] – Informa se o grafo que está armazenado na memória possui caminho 
 euleriano.
 
+![image](https://github.com/Leonardo-Biagiotti/UBS-Guarulhos/assets/83624858/79c01276-e87c-418c-8af7-10c9c72ef100)
+
 
 Opção [12] – Informa o grau dos vértices do grafo que está armazenado na memória.
 (Imagem cortada para facilitar a visualização).
 
+![image](https://github.com/Leonardo-Biagiotti/UBS-Guarulhos/assets/83624858/98b4a279-c4dc-41b5-92c6-d3d0ecfe413c)
 
 Opção [13] – Lista todas as UBSs (vértices). (Imagem cortada para facilitar a 
 visualização).
